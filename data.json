@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-11-14T20:16:42.877460+00:00",
+    "last_updated": "2026-11-21T21:23:14.313382+00:00",
     "note": "Feeds auto-regenerated weekly by .github/workflows/refresh-feed.yml (merged with existing items, deduped by URL). Edit `social` and `pinned_work` directly — those are never overwritten."
   },
   "social": {
@@ -11,6 +11,30 @@
   },
   "feeds": {
     "github_commits": [
+      {
+        "type": "commit",
+        "repo": "divyajotsingh093/divyajot-website",
+        "title": "Add 'The harness has to learn' to writing; support fenced code blocks",
+        "url": "https://github.com/divyajotsingh093/divyajot-website/commit/7d26ca7b8d4f5835eed0dc61fc759440ddcda54a",
+        "date": "2026-11-15T08:25:38Z",
+        "sha": "7d26ca7"
+      },
+      {
+        "type": "commit",
+        "repo": "divyajotsingh093/insurebench",
+        "title": "Value map: avoid overlapping frontier labels",
+        "url": "https://github.com/divyajotsingh093/insurebench/commit/8f8565afda74709a59c573298c284280bbc581d1",
+        "date": "2026-11-15T08:06:54Z",
+        "sha": "8f8565a"
+      },
+      {
+        "type": "commit",
+        "repo": "divyajotsingh093/insurebench",
+        "title": "Leaderboard v2: Snorkel-style index chart with metric/log/sort controls, value map with per-axis log, harness workbench, head-to-head, benchmark cards; Neutrinos remote-agent harness",
+        "url": "https://github.com/divyajotsingh093/insurebench/commit/6b8036219b575e621f60a3898e89a255be4a2579",
+        "date": "2026-11-15T08:04:57Z",
+        "sha": "6b80362"
+      },
       {
         "type": "commit",
         "repo": "divyajotsingh093/divyajot-website",
@@ -66,30 +90,6 @@
         "url": "https://github.com/divyajotsingh093/companybrain/commit/50f2879216ef5e06a60190966168617f02f331a6",
         "date": "2026-08-02T15:47:07Z",
         "sha": "50f2879"
-      },
-      {
-        "type": "commit",
-        "repo": "divyajotsingh093/companybrain",
-        "title": "Make the README true after the fork, and supersede ADR-0001",
-        "url": "https://github.com/divyajotsingh093/companybrain/commit/3228f1e15bf35075ddd093adbdd474295a34f046",
-        "date": "2026-08-02T15:37:58Z",
-        "sha": "3228f1e"
-      },
-      {
-        "type": "commit",
-        "repo": "divyajotsingh093/event-driven-architecture-starter",
-        "title": "Initial commit",
-        "url": "https://github.com/divyajotsingh093/event-driven-architecture-starter/commit/4fcb157ffb97ffbb6deec96b4497b4fb5a7d6764",
-        "date": "2026-06-17T01:46:48Z",
-        "sha": "4fcb157"
-      },
-      {
-        "type": "commit",
-        "repo": "divyajotsingh093/AgentForgeNew",
-        "title": "Adjust authentication flow and loading states for application access",
-        "url": "https://github.com/divyajotsingh093/AgentForgeNew/commit/ae92bd65003af6e0e5d370823ab6cf4c56086cf8",
-        "date": "2025-10-06T04:21:29Z",
-        "sha": "ae92bd6"
       }
     ],
     "substack_posts": [
