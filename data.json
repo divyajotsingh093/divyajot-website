@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-12-13T06:10:39.859151+00:00",
+    "last_updated": "2026-12-19T19:27:46.549011+00:00",
     "note": "Feeds auto-regenerated weekly by .github/workflows/refresh-feed.yml (merged with existing items, deduped by URL). Edit `social` and `pinned_work` directly — those are never overwritten."
   },
   "social": {
